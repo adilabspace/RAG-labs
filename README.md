@@ -1,4 +1,4 @@
-# Enterprise RAG Engineering & Evaluation Labs
+# Enterprise RAG Engineering & Evaluation Labs (Prof Mounir Ghogho, UM6P)
 
 Hands-on 1.5-day workshop covering **Naive Vector RAG**, **Ragas Evaluation & Synthetic Test Generation**, **Hybrid Search (Dense + BM25) & Cross-Encoder Reranking**, **GraphRAG**, and **Agentic RAG**.
 
