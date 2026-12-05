@@ -1,4 +1,3 @@
-markdown
 # Enterprise RAG Engineering & Evaluation Labs
 
 Hands-on 1.5-day workshop covering **Naive Vector RAG**, **Ragas Evaluation & Synthetic Test Generation**, **Hybrid Search (Dense + BM25) & Cross-Encoder Reranking**, **GraphRAG**, and **Agentic RAG**.
